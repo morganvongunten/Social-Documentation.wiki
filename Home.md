@@ -1,0 +1,2 @@
+Welcome to the Social-Documentation wiki!
+This is where I'll share what I'm learning about social media management, marketing, and everything in-between. I'm new at this, been doing it for two months, and am excited to document what I learn.
